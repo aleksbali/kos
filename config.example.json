@@ -1,0 +1,30 @@
+{
+  "version": "0.1",
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "name": "kos_db",
+    "user": "kos",
+    "password": "YOUR_PASSWORD"
+  },
+  "redis": {
+    "host": "localhost",
+    "port": 6379,
+    "password": ""
+  },
+  "telegram": {
+    "bot_token": "YOUR_BOT_TOKEN",
+    "admin_chat_id": 0
+  },
+  "llm": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-4-20250514"
+  },
+  "agents": {
+    "tiers": {
+      "director": ["engineering_director"],
+      "managers": ["platform_engineering_manager", "product_engineering_manager", "qa_security_manager"],
+      "executors": ["backend_developer", "frontend_developer", "devops_engineer", "sre", "database_optimizer", "security_engineer", "ai_integration_engineer", "senior_developer_reviewer", "technical_writer"]
+    }
+  }
+}
